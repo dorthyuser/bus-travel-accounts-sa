@@ -1,0 +1,26 @@
+{
+ "name": "bus-travel-accounts-sa",
+ "version": "1.1.0",
+ "type": "module",
+ "description": "Migrated Bus Travel Accounts Service (Express.js)",
+ "main": "src/index.js",
+ "scripts": {
+ "start": "node src/index.js",
+ "dev": "nodemon --watch src --exec "node src/index.js"",
+ "test": "echo "No tests defined" && exit 0"
+ },
+ "keywords": [],
+ "author": "Migrated",
+ "license": "MIT",
+ "dependencies": {
+ "cors": "^2.8.5",
+ "express": "^4.18.2",
+ "helmet": "^6.0.1",
+ "joi": "^17.7.0",
+ "morgan": "^1.10.0",
+ "uuid": "^9.0.0"
+ },
+ "devDependencies": {
+ "nodemon": "^2.0.22"
+ }
+}
